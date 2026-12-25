@@ -1,0 +1,24 @@
+title: Known ARTEX User Agents
+id: 5b0f3a1e-6f0c-4f0e-9a55-3c1d8f2b7e41
+status: experimental
+description: Detects user agent strings reported for the ARTEX framework. Easily changed by operators, so absence proves nothing.
+references:
+    - https://www.ic3.gov/PSA/2026/PSA261205
+    - https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/
+author: Anshu Gupta
+date: 2026-12-25
+tags:
+    - attack.reconnaissance
+    - attack.t1595
+logsource:
+    category: webserver
+detection:
+    selection_name:
+        cs-user-agent|contains: 'artex'
+    selection_fetch:
+        cs-user-agent|startswith: 'norma/'
+    condition: 1 of selection_*
+falsepositives:
+    - Authorized penetration tests that use ARTEX
+    - Other tools that share the norma fetch library
+level: medium

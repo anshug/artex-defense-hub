@@ -1,0 +1,56 @@
+type,indicator,description,source,published,checked
+ipv4,91.92.240[.]238,ARTEX server (Storm-3358),FBI FLASH-20261113-001 citing Microsoft,2026-11-13,source
+ipv4,85.11.168[.]45,ARTEX server (Storm-3358),FBI FLASH-20261113-001 citing Microsoft,2026-11-13,source
+ipv4,178.16.54[.]129,ARTEX server (Storm-3358),FBI FLASH-20261113-001 citing Microsoft,2026-11-13,source
+ipv4,31.77.229[.]35,ARTEX server (Storm-3358),FBI FLASH-20261113-001 citing Microsoft,2026-11-13,source
+ipv4,85.11.167[.]52,Command and control (Storm-3358),FBI FLASH-20261113-001 citing Microsoft,2026-11-13,source
+ipv4,199.19.95[.]66,WISP command and control node (Storm-3358),FBI FLASH-20261113-001 citing Microsoft,2026-11-13,source
+ipv4,199.19.95[.]67,WISP command and control node (Storm-3358),FBI FLASH-20261113-001 citing Microsoft,2026-11-13,source
+ipv4,199.19.95[.]68,WISP command and control node (Storm-3358),FBI FLASH-20261113-001 citing Microsoft,2026-11-13,source
+ipv4,144.172.64[.]60,ConnectWise campaign: sign-ins and Graph API activity,FBI FLASH-20261113-001 citing Microsoft,2026-11-13,source
+ipv4,144.172.64[.]99,ConnectWise campaign: sign-ins and Graph API activity,FBI FLASH-20261113-001 citing Microsoft,2026-11-13,source
+ipv4,144.172.64[.]128,ConnectWise campaign: sign-ins and Graph API activity,FBI FLASH-20261113-001 citing Microsoft,2026-11-13,source
+ipv4,187.15.88[.]186,Graph API access via compromised apps; transient VPN address relevant 15-16 Oct 2026,FBI FLASH-20261113-001 citing Microsoft,2026-11-13,source
+ipv4,187.15.90[.]217,Graph API access via compromised apps; transient VPN address relevant 15-16 Oct 2026,FBI FLASH-20261113-001 citing Microsoft,2026-11-13,source
+ipv4,187.15.89[.]186,Graph API access via compromised apps; transient VPN address relevant 15-16 Oct 2026,FBI FLASH-20261113-001 citing Microsoft,2026-11-13,source
+ipv4,38.244.50[.]120,ARTEX host and open directory (South Korea finance campaign),FBI FLASH-20261113-001 citing CrowdStrike and Censys,2026-11-13,source
+ipv4,101.53.80[.]20,Proxy address (South Korea finance campaign),FBI FLASH-20261113-001 citing CrowdStrike,2026-11-13,source
+ipv4,205.214.59[.]31,Proxy address (South Korea finance campaign),FBI FLASH-20261113-001 citing CrowdStrike,2026-11-13,source
+ipv4,124.155.252[.]63,Proxy address (South Korea finance campaign),FBI FLASH-20261113-001 citing CrowdStrike,2026-11-13,source
+ipv4,154.201.79[.]246,Proxy address (South Korea finance campaign),FBI FLASH-20261113-001 citing CrowdStrike,2026-11-13,source
+ipv4,23.248.249[.]90,Proxy address (South Korea finance campaign),FBI FLASH-20261113-001 citing CrowdStrike,2026-11-13,source
+ipv4,23.158.220[.]98,Proxy address (South Korea finance campaign),FBI FLASH-20261113-001 citing CrowdStrike,2026-11-13,source
+ipv4,103.248.148[.]84,Proxy address (South Korea finance campaign),FBI FLASH-20261113-001 citing CrowdStrike,2026-11-13,source
+ipv4,203.160.133[.]172,Proxy address (South Korea finance campaign),FBI FLASH-20261113-001 citing CrowdStrike,2026-11-13,source
+ipv4,209.209.85[.]38,Proxy address (South Korea finance campaign),FBI FLASH-20261113-001 citing CrowdStrike,2026-11-13,source
+domain,xcai[.]pro,AI model API reseller used in the South Korea finance campaign; may have other customers,FBI FLASH-20261113-001 citing CrowdStrike,2026-11-13,source
+user-agent,artex-auth-pentest,Example given by the FBI; user agents are easily changed,FBI I-120526-PSA,2026-12-05,source
+user-agent,artex-enrich/*,Short GET to each newly found web asset,Microsoft,2026-11-25,source
+user-agent,norma/*,Agent's built-in web fetch tool; other tools may share it,Microsoft,2026-11-25,source
+docker-image,tomicdd/artex,Backdoored image,Cloud Security Alliance; SOCRadar,2026-11-06,source
+docker-image,congdonglinux/artex,Backdoored image,SOCRadar,2026-11-11,source
+ipv4,45.153.126[.]223,Command and control in a second campaign,ThreatDefence citing CrowdStrike,2026-11-16,deck
+ipv4,89.46.234[.]50,Command and control in a second campaign,ThreatDefence citing CrowdStrike,2026-11-16,deck
+ipv4,192.121.47[.]20,Command and control in a second campaign,ThreatDefence citing CrowdStrike,2026-11-16,deck
+ipv4,199.19.77[.]84,Secret-hunting source,Microsoft,2026-11-05,deck
+ipv4,65.87.223[.]26,Secret-hunting source,Microsoft,2026-11-05,deck
+ipv4,157.22.126[.]128,Secret-hunting source,Microsoft,2026-11-05,deck
+cidr,38.11.173[.]0/24,Hosting range with exposed consoles; shared hosting so expect false matches,SOCRadar,2026-11-12,deck
+cidr,38.11.221[.]0/24,Hosting range with exposed consoles; shared hosting so expect false matches,SOCRadar,2026-11-12,deck
+domain,nginxmysql[.]com,Reported ARTEX infrastructure,SentinelOne,2026-11-13,deck
+domain,sqlserver-sqlite[.]com,Reported ARTEX infrastructure,SentinelOne,2026-11-13,deck
+domain,www[.]ddduuuppp[.]com,Reported ARTEX infrastructure,SentinelOne,2026-11-13,deck
+domain,fofoapi[.]com,Reported ARTEX infrastructure,Hunt.io,2026-11-04,deck
+user-agent,artex-pentest/1.0,Weak on its own,Presentation,,deck
+user-agent,artex-readonly/1.0,Weak on its own,Presentation,,deck
+user-agent,ARTEX-worker/1.0,Weak on its own,Presentation,,deck
+user-agent,scopeweaver,Fork name; weak on its own,Presentation,,deck
+sha256,d5070f52262effe216b840711343bff8f2787f39208d887d8dfd9c673f8d1573,/app/artex binary in the backdoored image,Presentation,,deck
+favicon-mmh3,-576220750,ARTEX console favicon,Presentation,,deck
+favicon-mmh3,-1898746557,ARTEX console favicon in older builds,Presentation,,deck
+port,8787,Default console port; also seen on 8790 8890 443 and 80,Presentation,,deck
+filename,artex-exec-*,Temporary files on hosts,Presentation,,deck
+filename,artex-probe-<5 digits>,Temporary files on hosts,Presentation,,deck
+string,ARTEX_WRITE_PROBE,Marker string left by agents,Presentation,,deck
+string,ARTX_PERSIST_OK,Marker string left by agents,Presentation,,deck
+account,ArtexProbe,Account created by agents,Presentation,,deck

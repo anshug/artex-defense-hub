@@ -1,0 +1,14 @@
+// One IP trying three or more app identities in an hour, with failures and successes.
+// Thresholds follow Microsoft's 25 November 2026 ARTEX report. Tune before alerting.
+// Error 7000215 = invalid client secret. Error 7000222 = expired client secret.
+AADServicePrincipalSignInLogs
+| where TimeGenerated > ago(14d)
+| extend Failed = tostring(ResultType) != "0",
+         SecretError = tostring(ResultType) in ("7000215", "7000222")
+| summarize Apps = dcount(AppId), AppNames = make_set(ServicePrincipalName, 20),
+            Failures = countif(Failed), SecretErrors = countif(SecretError),
+            Successes = countif(not(Failed)),
+            FirstSeen = min(TimeGenerated), LastSeen = max(TimeGenerated)
+          by IPAddress, bin(TimeGenerated, 1h)
+| where Apps >= 3 and Failures > 0 and Successes > 0
+| order by SecretErrors desc, Apps desc

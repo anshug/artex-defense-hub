@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARTEX Defense Hub: detect and stop AI-driven attacks</title>
+<meta name="description" content="Free, defensive resource on ARTEX, the AI-driven attack framework: how it works, detection rules, indicators, a hardening checklist, incident response and a board briefing.">
+<link rel="canonical" href="https://anshug.github.io/artex-defense-hub/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ARTEX Defense Hub">
+<meta property="og:description" content="Understand, detect and stop AI-driven attacks.">
+<meta property="og:url" content="https://anshug.github.io/artex-defense-hub/">
+<meta property="og:image" content="https://anshug.github.io/artex-defense-hub/assets/banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#120405">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23C81A11'/%3E%3Cpath d='M8 25l8-18 8 18M11 19h10' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"ARTEX Defense Hub","description":"Free, defensive resource on ARTEX, the AI-driven attack framework: how it works, detection rules, indicators, a hardening checklist, incident response and a board briefing.","url":"https://anshug.github.io/artex-defense-hub/","license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,"dateModified":"2026-12-25","author":{"@type":"Person","name":"Anshu Gupta","url":"https://www.linkedin.com/in/fromanshu/"},"sameAs":"https://github.com/anshug/artex-defense-hub"}</script>
+<style>
+@font-face{font-family:Poppins;font-weight:400;font-display:swap;src:url(assets/fonts/poppins-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:500;font-display:swap;src:url(assets/fonts/poppins-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:700;font-display:swap;src:url(assets/fonts/poppins-latin-700-normal.woff2) format("woff2")}
+:root{--ink:#1d0f10;--mute:#6a5758;--line:#e8dddd;--red:#c81a11;--night:#120405}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.65 Poppins,system-ui,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:var(--red);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid #ff9a90;outline-offset:3px;border-radius:4px}
+.w{max-width:1180px;margin:0 auto;padding:0 28px}
+.dark{background:var(--night);color:#fff}
+.hero{background:radial-gradient(90% 130% at 100% 100%,#e0231a 0%,#a3150e 28%,#520c0a 58%,transparent 85%),var(--night);color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:6px 26px;padding:24px 0;font-size:15px;font-weight:500}
+nav a{color:#fff;text-decoration:none;padding:4px 0}
+nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;padding:64px 0 76px}
+h1{font-weight:700;font-size:clamp(44px,6.2vw,76px);line-height:1.04;letter-spacing:-.025em}
+.lead{font-size:clamp(19px,2.2vw,24px);line-height:1.45;margin-top:22px;max-width:27em}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-block;padding:13px 24px;border-radius:16px;font-weight:500;font-size:16px;text-decoration:none;border:1.5px solid #fff;color:#fff}
+.btn.p{background:#fff;color:#a3150e}
+.btn:hover{background:#fbe9e7;color:#a3150e}
+.meta{margin-top:22px;font-size:15px}
+.who{display:block;text-align:center;color:#fff;text-decoration:none;font-weight:700;font-size:19px}
+.who img{display:block;width:210px;height:210px;border-radius:50%;border:5px solid #fff;margin:0 auto 14px}
+.orgs{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:20px;padding:12px 18px;background:#fff;border-radius:16px}
+.orgs a{display:flex;align-items:center;gap:7px;color:#120405;text-decoration:none;font-size:15px;line-height:1;white-space:nowrap}
+.orgs a:hover{text-decoration:underline}
+.orgs b{font-weight:700}
+.orgs img{display:block;height:36px;width:auto}
+.orgs .g{height:30px}
+main>.w{padding-top:84px}
+h2{font-weight:700;font-size:clamp(28px,3.6vw,38px);line-height:1.2;letter-spacing:-.015em}
+.sub{margin-top:12px;max-width:40em;color:var(--mute)}
+.dates{padding-top:60px;padding-bottom:64px}
+.dates h2{max-width:20em}
+.dates dl{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:36px}
+.dates dt{font-weight:700;font-size:23px;line-height:1.3;border-top:2px solid #e0231a;padding-top:16px}
+.dates dd{margin-top:8px;color:#e9dcdc;font-size:16px}
+.dates .note{margin-top:32px;font-size:15px;color:#e9dcdc;max-width:50em}
+.dates a{color:#ff9a90}
+.group{display:grid;grid-template-columns:270px 1fr;gap:44px;padding:36px 0;border-top:1px solid var(--line)}
+.group:first-of-type{margin-top:36px}
+h3{font-weight:700;font-size:20px;line-height:1.3}
+.gh p{color:var(--mute);font-size:15.5px;margin-top:6px}
+.group li{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:start}
+.group li+li{margin-top:26px}
+.tn{font-weight:500;font-size:18px;line-height:1.4;color:var(--ink)}
+a.tn:hover{color:var(--red)}
+a.tn{text-decoration-color:var(--red)}
+.group li p{font-size:16px;color:var(--mute);margin-top:4px}
+.fmt{font-size:14px;color:var(--mute);border:1px solid var(--line);border-radius:8px;padding:2px 10px}
+.ed{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:6px;font-size:16px;font-weight:500}
+.steps{counter-reset:s;margin-top:32px;columns:2;column-gap:56px}
+.steps li{counter-increment:s;position:relative;padding:0 0 22px 46px;break-inside:avoid}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;font-weight:700;color:var(--red);font-size:20px;line-height:1.4}
+.steps b{font-weight:500;display:block}
+.steps span{color:var(--mute);font-size:16px}
+.use{margin-top:28px;padding:26px 30px;background:#fbf3f2;border-radius:16px}
+.use p+p{margin-top:10px}
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-weight:500;font-size:18px;cursor:pointer}
+details p{margin-top:10px;color:var(--mute);max-width:44em}
+.nb{white-space:nowrap}
+.faq{margin-top:30px}
+footer{margin-top:92px}
+.foot{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:44px;padding-top:64px;padding-bottom:64px}
+footer h2{font-size:28px}
+footer p{margin-top:14px;color:#e9dcdc;font-size:16px}
+footer a{color:#fff}
+.links h3{font-size:18px;margin-bottom:8px}
+.links li{padding:6px 0;font-size:16px;line-height:1.45}
+@media(max-width:900px){
+.w{padding-left:20px;padding-right:20px}
+.top{grid-template-columns:1fr;gap:36px;padding:36px 0 56px}
+.who{display:flex;align-items:center;gap:16px}
+.orgs{width:max-content;max-width:100%;gap:14px;padding:10px 14px}
+.orgs a{font-size:14px;gap:6px}
+.orgs img{height:30px}
+.orgs .g{height:25px}
+.who img{width:84px;height:84px;border-width:3px;margin:0}
+.dates dl,.foot{grid-template-columns:1fr;gap:28px}
+.group{grid-template-columns:1fr;gap:22px}
+.steps{columns:1}
+main>.w{padding-top:64px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(min-width:901px) and (max-width:1100px){.foot{grid-template-columns:repeat(3,1fr)}.foot>div:first-child{grid-column:1/-1}}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding-bottom:76px}
+.feat a{color:#fff;font-weight:500;font-size:18px;text-decoration:none}
+.feat a:hover span{text-decoration:underline}
+.feat img{display:block;width:100%;height:auto;border-radius:16px;border:1.5px solid #ffffff59;margin-bottom:12px}
+.top{padding-bottom:52px}
+.steps a{color:var(--red)}
+@media(max-width:600px){.feat{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="w">
+<nav aria-label="Page"><a href="https://youtu.be/-pWjzODkgqA">Video</a><a href="https://docs.google.com/presentation/d/1QVNjUjyfCbgEH-4Kk5gQQWM0jvZpgmxg4zX0TaJO_Qo/edit?usp=sharing">Presentation</a><a href="#hub">What is inside</a><a href="#start">Where to start</a><a href="#faq">FAQ</a><a href="https://github.com/anshug/artex-defense-hub">GitHub</a></nav>
+<div class="top"><div>
+<h1>ARTEX Defense Hub</h1>
+<p class="lead">Understand, detect and stop AI-driven attacks. Free guides, detection rules and checklists for security teams.</p>
+<div class="btns"><a class="btn p" href="#hub">See what is inside</a><a class="btn" href="https://github.com/anshug/artex-defense-hub">View on GitHub</a></div>
+<p class="meta">Open source under CC BY 4.0. Facts checked on 25 December 2026.</p>
+</div>
+<div class="by"><a class="who" href="https://www.linkedin.com/in/fromanshu/"><img src="assets/headshot.jpg" width="210" height="210" alt="">Anshu Gupta</a>
+<div class="orgs">
+<a href="https://www.tejascybernetwork.com"><img src="assets/logos/tejas.png" width="22" height="36" alt=""><b>Tejas</b></a>
+<a href="https://www.gciso.com"><img class="g" src="assets/logos/g-ciso.png" width="94" height="30" alt="G-CISO"></a>
+<a href="https://www.fixinsecurity.com"><img src="assets/logos/fixin-security.png" width="36" height="36" alt=""><span>Fixin <b>Security</b></span></a>
+</div></div>
+</div>
+<div class="feat">
+<a href="https://youtu.be/-pWjzODkgqA"><img src="assets/video-card.jpg" width="1280" height="720" alt=""><span>Watch the video: ARTEX, What You Need to Know and What to Do About It</span></a>
+<a href="https://docs.google.com/presentation/d/1QVNjUjyfCbgEH-4Kk5gQQWM0jvZpgmxg4zX0TaJO_Qo/edit?usp=sharing"><img src="assets/deck-card.jpg" width="1280" height="720" alt=""><span>Open the presentation in Google Slides</span></a>
+</div>
+</div></header>
+
+<div class="dark"><div class="w dates">
+<h2 style="max-width:none">The attacks are familiar. The speed is not.</h2>
+<dl>
+<div><dt>Under 3 hours</dt><dd>From first targeting to privileged access in some intrusions, according to the FBI.</dd></div>
+<div><dt>About 290 organizations</dt><dd>Targeted in one campaign that CrowdStrike believes a single operator ran. Targeted does not mean breached.</dd></div>
+<div><dt>2,250+ tenants</dt><dd>Faced sign-in attempts after app identities were stolen from one supplier, ConnectWise, according to the FBI.</dd></div>
+</dl>
+<p class="note">ARTEX is an open-source penetration testing framework that uses AI agents to plan and run an attack from a goal typed in plain language. The original was taken down on 8 October 2026, but copies are still in use. <a href="https://github.com/anshug/artex-defense-hub/blob/main/06-references/README.md">See the sources</a>.</p>
+</div></div>
+
+<main>
+<div class="w" id="hub">
+<h2>What is inside</h2>
+<p class="sub">Everything is on GitHub, free to use and adapt.</p>
+<section class="group"><div class="gh"><h3>Understand it</h3><p>What ARTEX is, and what really happened.</p></div><ul><li><div><a class="tn" href="https://github.com/anshug/artex-defense-hub/blob/main/01-what-is-artex/README.md">What is ARTEX</a><p>How the agents work, how the tool spread, a dated timeline and the reported incidents.</p></div><span class="fmt">Guide</span></li><li><div><a class="tn" href="https://github.com/anshug/artex-defense-hub/blob/main/06-references/README.md">Advisories and references</a><p>Government alerts and vendor research, sorted by name.</p></div><span class="fmt">Links</span></li></ul></section><section class="group"><div class="gh"><h3>Find it</h3><p>Hunt for behavior first, indicators second.</p></div><ul><li><div><a class="tn" href="https://github.com/anshug/artex-defense-hub/blob/main/02-detection/README.md">Detection guide</a><p>What to look for in web, identity, server and cloud logs, with starting thresholds.</p></div><span class="fmt">Guide</span></li><li><div><a class="tn" href="https://github.com/anshug/artex-defense-hub/blob/main/02-detection/iocs.csv">Indicators</a><p>Addresses, domains, user agents, files and hashes, each with its source.</p></div><span class="fmt">CSV</span></li><li><div><a class="tn" href="https://github.com/anshug/artex-defense-hub/blob/main/02-detection/rules/README.md">Starter detection rules</a><p>KQL, Sigma, Suricata and YARA rules to adapt and test.</p></div><span class="fmt">Rules</span></li></ul></section><section class="group"><div class="gh"><h3>Stop it</h3><p>Shrink what an agent can reach and use.</p></div><ul><li><div><a class="tn" href="https://github.com/anshug/artex-defense-hub/blob/main/03-hardening/README.md">Hardening checklist</a><p>What to do in the first week, within 30 days and within 90 days.</p></div><span class="fmt">Checklist</span></li></ul></section><section class="group"><div class="gh"><h3>Respond to it</h3><p>Contain in minutes and keep the evidence.</p></div><ul><li><div><a class="tn" href="https://github.com/anshug/artex-defense-hub/blob/main/04-incident-response/README.md">Incident response playbook</a><p>Six steps from confirming to restoring, plus what the FBI asks you to report.</p></div><span class="fmt">Playbook</span></li><li><div><a class="tn" href="https://github.com/anshug/artex-defense-hub/blob/main/04-incident-response/tabletop-exercise.md">Tabletop exercise</a><p>A fictional 60-minute scenario: a trusted app signs in at 2 a.m.</p></div><span class="fmt">Exercise</span></li></ul></section><section class="group"><div class="gh"><h3>Explain it</h3><p>Get the authority and budget to act.</p></div><ul><li><div><a class="tn" href="https://github.com/anshug/artex-defense-hub/blob/main/05-executive-briefing/README.md">Executive briefing</a><p>One page for a board or leadership team, with the questions to expect.</p></div><span class="fmt">Template</span></li></ul></section>
+</div>
+
+<div class="w" id="start">
+<h2>Do these five things first</h2>
+<p class="sub">Most reported intrusions began with something exposed or a credential that leaked.</p>
+<ol class="steps">
+<li><b>List everything that faces the internet</b><span>Include partner portals, mobile backends and apps no central team owns.</span></li>
+<li><b>Take admin interfaces off the internet</b><span>Turn off password-based deployment too.</span></li>
+<li><b>Find and rotate exposed secrets</b><span>Deleting the file is not enough.</span></li>
+<li><b>Review app identities</b><span>Look for new credentials, consents and roles, and unfamiliar sign-in sources.</span></li>
+<li><b>Pre-approve containment</b><span>Let the on-call analyst disable a key or session at 2 a.m.</span></li>
+</ol>
+<div class="use"><p>Then work through the <a href="https://github.com/anshug/artex-defense-hub/blob/main/03-hardening/README.md">full hardening checklist</a>, and test it with the <a href="https://github.com/anshug/artex-defense-hub/blob/main/04-incident-response/tabletop-exercise.md">tabletop exercise</a>.</p></div>
+</div>
+
+<div class="w" id="faq">
+<h2>FAQ</h2>
+<div class="faq">
+<details><summary>Is ARTEX malware?</summary><p>No. It was built as a penetration testing tool, and authorized testers use it too. A match on an ARTEX indicator starts an investigation. It does not prove an attack.</p></details><details><summary>Can I block ARTEX with a list of IP addresses?</summary><p>Not reliably. Addresses are rented for short periods and forks change the tool's name. Use indicators to search old logs, and behavior to detect new activity.</p></details><details><summary>Is ARTEX the only tool like this?</summary><p>No. CISA's 30 November 2026 alert also names Cairn, PentAGI, HexStrike and Cyber Strike AI. The defenses here are aimed at the behavior they share.</p></details><details><summary>Does this project contain ARTEX?</summary><p>No. It holds no ARTEX code, and it does not link to copies of the tool.</p></details><details><summary>Can I reuse this material?</summary><p>Yes, including commercially, with attribution. For example: "ARTEX Defense Hub by Anshu Gupta, licensed under CC BY 4.0", with a link to the license and a note if you changed it.</p></details>
+</div></div>
+</main>
+
+<footer class="hero"><div class="w foot">
+<div><h2>Made by Anshu Gupta</h2>
+<p>Founder and CISO, Fixin Security. Founder of <a href="https://www.tejascybernetwork.com">Tejas Cyber Network</a>, a global cybersecurity community.</p>
+<p>If the hub helps you, <a href="https://github.com/anshug/artex-defense-hub">star the repo</a> so other defenders can find it. Found a gap or an error? <a href="https://github.com/anshug/artex-defense-hub/issues">Open an issue</a>.</p>
+<p>Copyright 2026 Anshu Gupta. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Provided as is, without warranty.</p></div>
+<div class="links"><h3>Join the communities</h3><ul>
+<li><a href="https://www.tejascybernetwork.com">Join Tejas</a></li>
+<li><a href="https://www.gciso.com/#apply">Join G-CISO: request an invitation</a></li>
+</ul></div>
+<div class="links"><h3>Follow on LinkedIn</h3><ul>
+<li><a href="https://www.linkedin.com/company/tejas-cyber-network/">Tejas</a></li>
+<li><a href="https://www.linkedin.com/company/gciso/">G-CISO</a></li>
+<li><a href="https://www.linkedin.com/company/fixin-security/">Fixin Security</a></li>
+<li><a href="https://www.linkedin.com/in/fromanshu/">Anshu Gupta</a></li>
+</ul></div>
+<div class="links"><h3>More from Anshu</h3><ul>
+<li><a href="https://youtu.be/-pWjzODkgqA">ARTEX video</a></li>
+<li><a href="https://docs.google.com/presentation/d/1QVNjUjyfCbgEH-4Kk5gQQWM0jvZpgmxg4zX0TaJO_Qo/edit?usp=sharing">ARTEX presentation</a></li>
+<li><a href="https://anshug.github.io/pqc-migration-kit/">PQC Migration Kit</a></li>
+<li><a href="https://www.anshugupta.com">anshugupta.com</a></li>
+<li><a href="https://www.fixinsecurity.com">fixinsecurity.com</a></li>
+</ul></div>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or adapt this material, please cite it as below."
+title: "ARTEX Defense Hub"
+type: dataset
+authors:
+  - given-names: Anshu
+    family-names: Gupta
+    affiliation: Fixin Security
+    website: "https://www.linkedin.com/in/fromanshu/"
+date-released: "2026-12-25"
+url: "https://anshug.github.io/artex-defense-hub/"
+repository-code: "https://github.com/anshug/artex-defense-hub"
+license: CC-BY-4.0
+keywords:
+  - ARTEX
+  - agentic offensive frameworks
+  - AI-driven attacks
+  - threat detection
+  - incident response

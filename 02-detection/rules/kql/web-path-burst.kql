@@ -1,0 +1,12 @@
+// 100 or more distinct paths with 50 or more 4xx errors from one source in a minute.
+// Behind a proxy or CDN, cIP may be the proxy. Use the forwarded client address if you log it.
+W3CIISLog
+| where TimeGenerated > ago(7d)
+| extend Status = toint(scStatus)
+| summarize Requests = count(), Paths = dcount(csUriStem),
+            ClientErrors = countif(Status between (400 .. 499)),
+            Successes = countif(Status between (200 .. 299)),
+            UserAgents = dcount(csUserAgent), SamplePaths = make_set(csUriStem, 15)
+          by cIP, sSiteName, bin(TimeGenerated, 1m)
+| where Paths >= 100 and ClientErrors >= 50
+| order by Paths desc
