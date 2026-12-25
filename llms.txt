@@ -1,0 +1,20 @@
+# ARTEX Defense Hub
+
+> Free, defensive resource by Anshu Gupta on ARTEX, the AI-driven attack framework, and similar tools. It covers how ARTEX works, detection, hardening, incident response and executive briefing. It holds no attack code. Licensed CC BY 4.0.
+
+## Guides
+
+- [What is ARTEX? How the AI attack framework works](https://anshug.github.io/artex-defense-hub/01-what-is-artex/): ARTEX explained: how its AI agents plan and run an attack, how it spread after the GitHub takedown, a 2026 timeline, and what happened in the reported incidents.
+- [How to detect ARTEX: behavior, indicators and decoys](https://anshug.github.io/artex-defense-hub/02-detection/): Detect ARTEX and similar AI-driven attacks: log patterns with starting thresholds, how to use the indicators safely, Docker checks and decoy ideas.
+- [ARTEX detection rules: KQL, Sigma, Suricata and YARA](https://anshug.github.io/artex-defense-hub/02-detection/rules/): Free starter detection rules for ARTEX and AI-driven attacks: KQL for Microsoft Sentinel, Sigma, Suricata and YARA, with what each one needs.
+- [ARTEX hardening checklist: first week, 30 and 90 days](https://anshug.github.io/artex-defense-hub/03-hardening/): A prioritized checklist to defend against ARTEX: reduce internet exposure, protect app identities, rotate secrets and prepare automatic containment.
+- [ARTEX incident response playbook](https://anshug.github.io/artex-defense-hub/04-incident-response/): What to do if you suspect an ARTEX intrusion: contain and preserve evidence at the same time, look back far enough, and report to the FBI.
+- [AI-driven attack tabletop exercise (60 minutes)](https://anshug.github.io/artex-defense-hub/04-incident-response/tabletop-exercise.html): A free 60-minute tabletop exercise for an AI-driven intrusion through a trusted third-party app, with six timed events, questions and a score sheet.
+- [ARTEX board and executive briefing (one page)](https://anshug.github.io/artex-defense-hub/05-executive-briefing/): A one-page ARTEX briefing for boards and executives: what changed, why it matters, the decisions needed and the questions to expect.
+- [ARTEX advisories and research from the FBI, CISA and vendors](https://anshug.github.io/artex-defense-hub/06-references/): ARTEX advisories and research in one list, sorted by name: FBI, CISA, CERT-EU, Microsoft, CrowdStrike, Google, Unit 42, Check Point and more.
+
+## Data and source
+
+- [Indicators (CSV)](https://github.com/anshug/artex-defense-hub/blob/main/02-detection/iocs.csv): each entry lists its source
+- [GitHub repository](https://github.com/anshug/artex-defense-hub)
+- [Video: What Is ARTEX? The FBI Warning Explained and What to Do Now](https://youtu.be/-pWjzODkgqA)

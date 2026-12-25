@@ -14,6 +14,8 @@ Corrections, detections and links to new advisories are welcome. Open an issue o
 - Include customer data, internal logs or live credentials.
 - Add product promotion.
 
+The website pages are built from the Markdown files. After editing a guide, run `pip install markdown && python3 tools/build_site.py`, or leave that to the maintainer.
+
 By contributing, you agree that your work is shared under [CC BY 4.0](LICENSE).
 
 Maintained by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/).

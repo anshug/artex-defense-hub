@@ -11,9 +11,11 @@
 | [![Watch the ARTEX video on YouTube](assets/video-card.jpg)](https://youtu.be/-pWjzODkgqA) | [![Open the ARTEX presentation in Google Slides](assets/deck-card.jpg)](https://docs.google.com/presentation/d/1QVNjUjyfCbgEH-4Kk5gQQWM0jvZpgmxg4zX0TaJO_Qo/edit?usp=sharing) |
 | [**What Is ARTEX? The FBI Warning Explained and What to Do Now**](https://youtu.be/-pWjzODkgqA) | [**ARTEX - What You Need to Know and What to Do About It**](https://docs.google.com/presentation/d/1QVNjUjyfCbgEH-4Kk5gQQWM0jvZpgmxg4zX0TaJO_Qo/edit?usp=sharing) |
 
-A free, defensive resource for CISOs, SOC analysts, cloud and identity teams who need to understand ARTEX, find out whether it has touched them, and make the next attempt fail.
+**Free ARTEX detection rules, indicators of compromise (IOCs), a hardening checklist, an incident response playbook and a board briefing.** For CISOs, SOC analysts, threat hunters, and cloud and identity teams who need to understand ARTEX, find out whether it has touched them, and make the next attempt fail.
 
-Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/). Facts last checked: **25 December 2026**. Homepage: [anshug.github.io/artex-defense-hub](https://anshug.github.io/artex-defense-hub/)
+**Jump to:** [What is ARTEX](01-what-is-artex/README.md) | [Detection](02-detection/README.md) | [Rules](02-detection/rules/README.md) | [Checklist](03-hardening/README.md) | [Incident response](04-incident-response/README.md) | [Tabletop](04-incident-response/tabletop-exercise.md) | [Board briefing](05-executive-briefing/README.md) | [Advisories](06-references/README.md)
+
+Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/). Facts last checked: **25 December 2026**. Read it as a website: [anshug.github.io/artex-defense-hub](https://anshug.github.io/artex-defense-hub/)
 
 ## ARTEX in one minute
 

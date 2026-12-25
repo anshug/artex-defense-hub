@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARTEX advisories and research from the FBI, CISA and vendors</title>
+<meta name="description" content="ARTEX advisories and research in one list, sorted by name: FBI, CISA, CERT-EU, Microsoft, CrowdStrike, Google, Unit 42, Check Point and more.">
+<meta name="author" content="Anshu Gupta">
+<link rel="canonical" href="https://anshug.github.io/artex-defense-hub/06-references/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ARTEX Defense Hub">
+<meta property="og:title" content="ARTEX advisories and research from the FBI, CISA and vendors">
+<meta property="og:description" content="ARTEX advisories and research in one list, sorted by name: FBI, CISA, CERT-EU, Microsoft, CrowdStrike, Google, Unit 42, Check Point and more.">
+<meta property="og:url" content="https://anshug.github.io/artex-defense-hub/06-references/">
+<meta property="og:image" content="https://anshug.github.io/artex-defense-hub/assets/banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#120405">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23C81A11'/%3E%3Cpath d='M8 25l8-18 8 18M11 19h10' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "ARTEX advisories and research from the FBI, CISA and vendors", "description": "ARTEX advisories and research in one list, sorted by name: FBI, CISA, CERT-EU, Microsoft, CrowdStrike, Google, Unit 42, Check Point and more.", "url": "https://anshug.github.io/artex-defense-hub/06-references/", "image": "https://anshug.github.io/artex-defense-hub/assets/banner.jpg", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "en", "author": {"@type": "Person", "name": "Anshu Gupta", "url": "https://www.linkedin.com/in/fromanshu/", "jobTitle": "Founder and CISO", "worksFor": {"@type": "Organization", "name": "Fixin Security", "url": "https://www.fixinsecurity.com"}, "sameAs": ["https://www.anshugupta.com", "https://github.com/anshug", "https://www.youtube.com/@tohimanshu"]}, "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "isPartOf": {"@type": "WebSite", "name": "ARTEX Defense Hub", "url": "https://anshug.github.io/artex-defense-hub/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ARTEX Defense Hub", "item": "https://anshug.github.io/artex-defense-hub/"}, {"@type": "ListItem", "position": 2, "name": "Advisories and references", "item": "https://anshug.github.io/artex-defense-hub/06-references/"}]}]}</script>
+<style>
+@font-face{font-family:Poppins;font-weight:400;font-display:swap;src:url(../assets/fonts/poppins-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:500;font-display:swap;src:url(../assets/fonts/poppins-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:700;font-display:swap;src:url(../assets/fonts/poppins-latin-700-normal.woff2) format("woff2")}
+:root{--ink:#1d0f10;--mute:#6a5758;--line:#e8dddd;--red:#c81a11;--night:#120405}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.65 Poppins,system-ui,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:var(--red);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid #ff9a90;outline-offset:3px;border-radius:4px}
+.w{max-width:1180px;margin:0 auto;padding:0 28px}
+.dark{background:var(--night);color:#fff}
+.hero{background:radial-gradient(90% 130% at 100% 100%,#e0231a 0%,#a3150e 28%,#520c0a 58%,transparent 85%),var(--night);color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:6px 26px;padding:24px 0;font-size:15px;font-weight:500}
+nav a{color:#fff;text-decoration:none;padding:4px 0}
+nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;padding:64px 0 76px}
+h1{font-weight:700;font-size:clamp(44px,6.2vw,76px);line-height:1.04;letter-spacing:-.025em}
+.lead{font-size:clamp(19px,2.2vw,24px);line-height:1.45;margin-top:22px;max-width:27em}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-block;padding:13px 24px;border-radius:16px;font-weight:500;font-size:16px;text-decoration:none;border:1.5px solid #fff;color:#fff}
+.btn.p{background:#fff;color:#a3150e}
+.btn:hover{background:#fbe9e7;color:#a3150e}
+.meta{margin-top:22px;font-size:15px}
+.who{display:block;text-align:center;color:#fff;text-decoration:none;font-weight:700;font-size:19px}
+.who img{display:block;width:210px;height:210px;border-radius:50%;border:5px solid #fff;margin:0 auto 14px}
+.orgs{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:20px;padding:12px 18px;background:#fff;border-radius:16px}
+.orgs a{display:flex;align-items:center;gap:7px;color:#120405;text-decoration:none;font-size:15px;line-height:1;white-space:nowrap}
+.orgs a:hover{text-decoration:underline}
+.orgs b{font-weight:700}
+.orgs img{display:block;height:36px;width:auto}
+.orgs .g{height:30px}
+main>.w{padding-top:84px}
+h2{font-weight:700;font-size:clamp(28px,3.6vw,38px);line-height:1.2;letter-spacing:-.015em}
+.sub{margin-top:12px;max-width:40em;color:var(--mute)}
+.dates{padding-top:60px;padding-bottom:64px}
+.dates h2{max-width:20em}
+.dates dl{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:36px}
+.dates dt{font-weight:700;font-size:23px;line-height:1.3;border-top:2px solid #e0231a;padding-top:16px}
+.dates dd{margin-top:8px;color:#e9dcdc;font-size:16px}
+.dates .note{margin-top:32px;font-size:15px;color:#e9dcdc;max-width:50em}
+.dates a{color:#ff9a90}
+.group{display:grid;grid-template-columns:270px 1fr;gap:44px;padding:36px 0;border-top:1px solid var(--line)}
+.group:first-of-type{margin-top:36px}
+h3{font-weight:700;font-size:20px;line-height:1.3}
+.gh p{color:var(--mute);font-size:15.5px;margin-top:6px}
+.group li{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:start}
+.group li+li{margin-top:26px}
+.tn{font-weight:500;font-size:18px;line-height:1.4;color:var(--ink)}
+a.tn:hover{color:var(--red)}
+a.tn{text-decoration-color:var(--red)}
+.group li p{font-size:16px;color:var(--mute);margin-top:4px}
+.fmt{font-size:14px;color:var(--mute);border:1px solid var(--line);border-radius:8px;padding:2px 10px}
+.ed{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:6px;font-size:16px;font-weight:500}
+.steps{counter-reset:s;margin-top:32px;columns:2;column-gap:56px}
+.steps li{counter-increment:s;position:relative;padding:0 0 22px 46px;break-inside:avoid}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;font-weight:700;color:var(--red);font-size:20px;line-height:1.4}
+.steps b{font-weight:500;display:block}
+.steps span{color:var(--mute);font-size:16px}
+.use{margin-top:28px;padding:26px 30px;background:#fbf3f2;border-radius:16px}
+.use p+p{margin-top:10px}
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-weight:500;font-size:18px;cursor:pointer}
+details p{margin-top:10px;color:var(--mute);max-width:44em}
+.nb{white-space:nowrap}
+.faq{margin-top:30px}
+footer{margin-top:92px}
+.foot{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:44px;padding-top:64px;padding-bottom:64px}
+footer h2{font-size:28px}
+footer p{margin-top:14px;color:#e9dcdc;font-size:16px}
+footer a{color:#fff}
+.links h3{font-size:18px;margin-bottom:8px}
+.links li{padding:6px 0;font-size:16px;line-height:1.45}
+@media(max-width:900px){
+.w{padding-left:20px;padding-right:20px}
+.top{grid-template-columns:1fr;gap:36px;padding:36px 0 56px}
+.who{display:flex;align-items:center;gap:16px}
+.orgs{width:max-content;max-width:100%;gap:14px;padding:10px 14px}
+.orgs a{font-size:14px;gap:6px}
+.orgs img{height:30px}
+.orgs .g{height:25px}
+.who img{width:84px;height:84px;border-width:3px;margin:0}
+.dates dl,.foot{grid-template-columns:1fr;gap:28px}
+.group{grid-template-columns:1fr;gap:22px}
+.steps{columns:1}
+main>.w{padding-top:64px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(min-width:901px) and (max-width:1100px){.foot{grid-template-columns:repeat(3,1fr)}.foot>div:first-child{grid-column:1/-1}}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding-bottom:76px}
+.feat a{color:#fff;font-weight:500;font-size:18px;text-decoration:none}
+.feat a:hover span{text-decoration:underline}
+.feat img{display:block;width:100%;height:auto;border-radius:16px;border:1.5px solid #ffffff59;margin-bottom:12px}
+.top{padding-bottom:52px}
+.steps a{color:var(--red)}
+@media(max-width:600px){.feat{grid-template-columns:1fr}}
+
+.bar{border-bottom:0}.bar nav{padding:18px 0}.bar nav a:first-child{font-weight:700}
+.doc{max-width:860px;margin:0 auto;padding:52px 28px 0}
+.doc h1{font-size:clamp(32px,4.6vw,48px);line-height:1.12}
+.doc h2{font-size:clamp(24px,3vw,30px);margin-top:52px}
+.doc h3{margin-top:32px}
+.doc p,.doc ul,.doc ol,.doc pre,.doc blockquote,.doc .tw{margin-top:16px}
+.doc ul{list-style:disc;padding-left:24px}.doc ol{list-style:decimal;padding-left:26px}.doc li{margin-top:8px}
+.doc ul.task{list-style:none;padding-left:0}.doc ul.task li{display:grid;grid-template-columns:22px 1fr;gap:8px}
+.doc ul.task input{width:18px;height:18px;margin:5px 0 0;accent-color:#c81a11}
+.tw{overflow-x:auto}.doc table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.5}
+.doc th,.doc td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-top:1px solid var(--line);min-width:110px}
+.doc th{border-top:0;font-weight:700}
+.doc code{font-size:.9em;background:#fbf3f2;padding:2px 6px;border-radius:5px;overflow-wrap:anywhere}
+.doc pre{background:#fbf3f2;padding:18px 20px;border-radius:12px;overflow-x:auto}.doc pre code{padding:0;background:none;overflow-wrap:normal}
+.doc blockquote{margin-left:0;margin-right:0;padding:18px 24px;background:#fbf3f2;border-radius:16px}.doc blockquote p{margin:0}
+.doc hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+.doc .crumb+h1{margin-top:12px}.crumb{font-size:15px;color:var(--mute)}
+.more{margin-top:56px;padding:26px 30px;background:#fbf3f2;border-radius:16px}.more h2{margin:0;font-size:22px}
+@media(max-width:900px){.doc{padding:36px 20px 0}}
+</style>
+</head>
+<body>
+<header class="dark bar"><div class="w"><nav aria-label="Site"><a href="../">ARTEX Defense Hub</a><a href="https://youtu.be/-pWjzODkgqA">Video</a><a href="../02-detection/">Detection</a><a href="../03-hardening/">Checklist</a><a href="../04-incident-response/">Response</a><a href="https://github.com/anshug/artex-defense-hub">GitHub</a></nav></div></header>
+<main class="doc">
+<p class="crumb"><a href="../">ARTEX Defense Hub</a> / Advisories and references</p>
+<h1 id="artex-advisories-and-research-from-the-fbi-cisa-and-vendors">ARTEX advisories and research from the FBI, CISA and vendors</h1>
+<p>Sorted by name. No link here leads to a copy of ARTEX. Entries marked * were found through another cited source and were not opened for this repo.</p>
+<h2 id="start-with-these">Start with these</h2>
+<ol>
+<li><a href="https://www.ic3.gov/csa/2026/261113.pdf">FBI FLASH-20261113-001</a>: the baseline, with indicators and mitigations</li>
+<li><a href="https://www.ic3.gov/PSA/2026/PSA261205">FBI I-120526-PSA</a>: the December update, with 102 more addresses</li>
+<li><a href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/">Microsoft: What defenders need to know about ARTEX</a>: detection logic and hunting queries</li>
+</ol>
+<h2 id="government-and-certs">Government and CERTs</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Organization</th>
+<th>Publication</th>
+<th>Date (2026)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CERT-EU</td>
+<td><a href="https://cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex">From penetration testing to cyber threat: beware of ARTEX</a> *</td>
+<td>5 Nov</td>
+</tr>
+<tr>
+<td>CERT-In</td>
+<td><a href="https://www.cert-in.org.in/s2cMainServlet?CACODE=CICA-2026-3651&amp;pageid=PUBADV01">Advisory CICA-2026-3651</a> *</td>
+<td></td>
+</tr>
+<tr>
+<td>CISA</td>
+<td><a href="https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks">Defending Against Malicious Use of Agentic Offensive Frameworks</a> *</td>
+<td>30 Nov, updated 8 Dec</td>
+</tr>
+<tr>
+<td>FBI</td>
+<td><a href="https://www.ic3.gov/csa/2026/261113.pdf">Threat Overview of ARTEX Autonomous Penetration Testing Framework</a></td>
+<td>13 Nov</td>
+</tr>
+<tr>
+<td>FBI</td>
+<td><a href="https://www.ic3.gov/PSA/2026/PSA261205">Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector</a></td>
+<td>5 Dec</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="vendors-and-researchers">Vendors and researchers</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Organization</th>
+<th>Publication</th>
+<th>Date (2026)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Amazon</td>
+<td><a href="https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/">Threat actors running cybercrime campaigns with ARTEX AI agents</a> *</td>
+<td></td>
+</tr>
+<tr>
+<td>Check Point</td>
+<td><a href="https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/">Hacking on Autopilot: Inside ARTEX Cybercrime Campaigns</a> *</td>
+<td>5 Nov</td>
+</tr>
+<tr>
+<td>Cloud Security Alliance</td>
+<td><a href="https://cloudsecurityalliance.org/artifacts/aof">Agentic Offensive Frameworks</a> *</td>
+<td>Nov</td>
+</tr>
+<tr>
+<td>Cloud Security Alliance</td>
+<td><a href="https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/11/CSA_research_note_trojanized_offensive_ai_tooling_20261106-csa-styled.pdf">Research note on trojanized offensive AI tooling</a> *</td>
+<td>6 Nov</td>
+</tr>
+<tr>
+<td>CrowdStrike</td>
+<td><a href="https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/">Unknown Threat Actor Uses AI-Driven ARTEX to Target South Korean Finance</a> *</td>
+<td>7 Oct</td>
+</tr>
+<tr>
+<td>CrowdStrike</td>
+<td><a href="https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/">VAPOR PANDA Uses AI-Driven ARTEX to Scale a Global Espionage Campaign</a> *</td>
+<td>29 Oct</td>
+</tr>
+<tr>
+<td>Datadog</td>
+<td><a href="https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/">ARTEX agentic attacks in AWS environments</a> *</td>
+<td></td>
+</tr>
+<tr>
+<td>Elastic</td>
+<td><a href="https://www.elastic.co/security-labs/threat-command/agentic-offensive-frameworks-detection-artex">Inside the loop: Five AI attack frameworks that never ask permission</a> *</td>
+<td>13 Nov</td>
+</tr>
+<tr>
+<td>GMO Cybersecurity</td>
+<td><a href="https://gmo-cybersecurity.com/blog/20261019/">ARTEX analysis (GMO blog)</a> *</td>
+<td>19 Oct</td>
+</tr>
+<tr>
+<td>Google</td>
+<td><a href="https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks">ARTEX and friends: enter agentic offensive frameworks</a> *</td>
+<td></td>
+</tr>
+<tr>
+<td>Google</td>
+<td><a href="https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold">Agentic threat activity crosses a significant threshold</a> *</td>
+<td>Nov</td>
+</tr>
+<tr>
+<td>Microsoft</td>
+<td><a href="https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/">Storm-0940, ARTEX and the ConnectWise supply chain compromise</a> *</td>
+<td>21 Oct</td>
+</tr>
+<tr>
+<td>Microsoft</td>
+<td><a href="https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/">Threat actors use agentic AI tooling to find and abuse exposed secrets</a> *</td>
+<td>5 Nov</td>
+</tr>
+<tr>
+<td>Microsoft</td>
+<td><a href="https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/">ARTEX abuse expands as cybercriminals target financial sector</a> *</td>
+<td>6 Nov</td>
+</tr>
+<tr>
+<td>Microsoft</td>
+<td><a href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/">What defenders need to know about ARTEX</a></td>
+<td>25 Nov</td>
+</tr>
+<tr>
+<td>Palo Alto Networks Unit 42</td>
+<td><a href="https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/">ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know</a> *</td>
+<td>11 Nov</td>
+</tr>
+<tr>
+<td>SentinelOne</td>
+<td><a href="https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/">ARTEX Unmasked</a> *</td>
+<td>13 Nov</td>
+</tr>
+<tr>
+<td>SOCRadar</td>
+<td><a href="https://socradar.io/blog/artex-ai-pentest-consoles-us/">ARTEX: 916 Exposed AI Pentest Consoles Mapped in the U.S.</a> *</td>
+<td>Nov</td>
+</tr>
+<tr>
+<td>Sysdig</td>
+<td><a href="https://www.sysdig.com/blog/ai-agent-exploits-zammad-zero-days-in-divd-breach-what-we-know-and-how-to-detect-it">AI agent exploits Zammad zero-days in DIVD breach</a> *</td>
+<td>2 Oct</td>
+</tr>
+<tr>
+<td>Wiz</td>
+<td><a href="https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks">Agentic attacks: ARTEX and offensive AI frameworks</a> *</td>
+<td></td>
+</tr>
+<tr>
+<td>Zscaler</td>
+<td><a href="https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean">Agentic AI pentesting framework used against South Korean targets</a> *</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="news-used-in-this-hub">News used in this hub</h2>
+<ul>
+<li>CSO Online: <a href="https://www.csoonline.com/article/4251068/european-commission-hr-hit-by-cyber-attack.html">European Commission HR hit by cyber attack</a> *</li>
+<li>Security Affairs: <a href="https://securityaffairs.com/?p=203483">European Commission cyberattack: ARTEX suspected</a> *</li>
+<li>The Register: <a href="https://www.theregister.com/a/5300652">DIVD breach</a> *</li>
+</ul>
+<h2 id="from-the-author">From the author</h2>
+<ul>
+<li>Video: <a href="https://youtu.be/-pWjzODkgqA">What Is ARTEX? The FBI Warning Explained and What to Do Now</a></li>
+<li>Slides: <a href="https://docs.google.com/presentation/d/1QVNjUjyfCbgEH-4Kk5gQQWM0jvZpgmxg4zX0TaJO_Qo/edit?usp=sharing">ARTEX - What You Need to Know and What to Do About It</a></li>
+</ul>
+<p>Know a report that belongs here? <a href="https://github.com/anshug/artex-defense-hub/issues">Open an issue</a>.</p>
+<div class="more"><h2>More in the hub</h2><ul><li><a href="../01-what-is-artex/">What is ARTEX</a></li><li><a href="../02-detection/">Detection</a></li><li><a href="../02-detection/rules/">Detection rules</a></li><li><a href="../03-hardening/">Hardening checklist</a></li><li><a href="../04-incident-response/">Incident response</a></li><li><a href="../04-incident-response/tabletop-exercise.html">Tabletop exercise</a></li><li><a href="../05-executive-briefing/">Executive briefing</a></li></ul></div>
+<p class="crumb">By <a href="https://www.linkedin.com/in/fromanshu/">Anshu Gupta</a>, Founder and CISO, <a href="https://www.fixinsecurity.com">Fixin Security</a>. <a href="https://github.com/anshug/artex-defense-hub/blob/main/06-references/README.md">View or improve this page on GitHub</a>.</p>
+</main>
+<footer class="hero"><div class="w foot" style="display:block"><p style="margin:0">Copyright 2026 Anshu Gupta. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. General guidance, provided as is, without warranty.</p></div></footer>
+</body>
+</html>
