@@ -17,6 +17,8 @@
 
 Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/). Facts last checked: **25 December 2026**. Read it as a website: [anshug.github.io/artex-defense-hub](https://anshug.github.io/artex-defense-hub/)
 
+Also available at [anshugupta.com](https://www.anshugupta.com/resources/artex-defense-hub) and [fixinsecurity.com](https://www.fixinsecurity.com/artex-defense-hub.html).
+
 ## ARTEX in one minute
 
 - **What it is.** An open-source penetration testing framework, released on GitHub in July 2026, that uses AI agents to plan and run an attack from a goal typed in plain language.
