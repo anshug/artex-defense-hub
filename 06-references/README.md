@@ -54,7 +54,7 @@ Sorted by name. No link here leads to a copy of ARTEX. Entries marked * were fou
 
 ## From the author
 
-- Video: [ARTEX - What You Need to Know and What to Do About It](https://youtu.be/-pWjzODkgqA)
+- Video: [What Is ARTEX? The FBI Warning Explained and What to Do Now](https://youtu.be/-pWjzODkgqA)
 - Slides: [ARTEX - What You Need to Know and What to Do About It](https://docs.google.com/presentation/d/1QVNjUjyfCbgEH-4Kk5gQQWM0jvZpgmxg4zX0TaJO_Qo/edit?usp=sharing)
 
 Know a report that belongs here? [Open an issue](https://github.com/anshug/artex-defense-hub/issues).

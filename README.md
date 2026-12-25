@@ -4,12 +4,12 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-blue)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/anshug/artex-defense-hub)](https://github.com/anshug/artex-defense-hub/stargazers)
 
-**Start here: ARTEX - What You Need to Know and What to Do About It**
+**Start here: the video and the presentation**
 
 | Watch the video | Open the presentation |
 |---|---|
 | [![Watch the ARTEX video on YouTube](assets/video-card.jpg)](https://youtu.be/-pWjzODkgqA) | [![Open the ARTEX presentation in Google Slides](assets/deck-card.jpg)](https://docs.google.com/presentation/d/1QVNjUjyfCbgEH-4Kk5gQQWM0jvZpgmxg4zX0TaJO_Qo/edit?usp=sharing) |
-| [**Watch on YouTube**](https://youtu.be/-pWjzODkgqA) | [**Open in Google Slides**](https://docs.google.com/presentation/d/1QVNjUjyfCbgEH-4Kk5gQQWM0jvZpgmxg4zX0TaJO_Qo/edit?usp=sharing) |
+| [**What Is ARTEX? The FBI Warning Explained and What to Do Now**](https://youtu.be/-pWjzODkgqA) | [**ARTEX - What You Need to Know and What to Do About It**](https://docs.google.com/presentation/d/1QVNjUjyfCbgEH-4Kk5gQQWM0jvZpgmxg4zX0TaJO_Qo/edit?usp=sharing) |
 
 A free, defensive resource for CISOs, SOC analysts, cloud and identity teams who need to understand ARTEX, find out whether it has touched them, and make the next attempt fail.
 
