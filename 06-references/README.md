@@ -52,6 +52,16 @@ Sorted by name. No link here leads to a copy of ARTEX. Entries marked * were fou
 - Security Affairs: [European Commission cyberattack: ARTEX suspected](https://securityaffairs.com/?p=203483) *
 - The Register: [DIVD breach](https://www.theregister.com/a/5300652) *
 
+## Keep Watching
+
+These general sources are not ARTEX feeds, and a blocklist alone will not stop ARTEX. They support the work in this hub:
+
+- [CISA Known Exploited Vulnerabilities (KEV)](https://www.cisa.gov/known-exploited-vulnerabilities-catalog): which exposed systems to patch first
+- [Emerging Threats (ET) Open](https://community.emergingthreats.net/) and [Sigma Rules](https://github.com/SigmaHQ/sigma): general detections to run alongside the [starter rules](../02-detection/rules/README.md)
+- [Shadowserver Reports](https://www.shadowserver.org/what-we-do/network-reporting/get-reports/): what your own networks and domains expose to the internet
+
+For more, see [Awesome Threat Feeds](https://anshug.github.io/awesome-threat-feeds/), my list of feeds, rules and advisories with their business-use terms.
+
 ## From the author
 
 - Video: [What Is ARTEX? The FBI Warning Explained and What to Do Now](https://youtu.be/-pWjzODkgqA)
