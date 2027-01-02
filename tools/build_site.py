@@ -165,5 +165,5 @@ open(os.path.join(ROOT, "llms.txt"), "w").write(
     "# ARTEX Defense Hub\n\n> Free, defensive resource by Anshu Gupta on ARTEX, the AI-driven attack framework, and similar tools. "
     "It covers how ARTEX works, detection, hardening, incident response and executive briefing. It holds no attack code. Licensed CC BY 4.0.\n\n## Guides\n\n"
     + "".join(f"- [{p[3]}]({url_of(p[1])}): {p[4]}\n" for p in PAGES)
-    + f"\n## Data and source\n\n- [Indicators (CSV)]({BLOB}02-detection/iocs.csv): each entry lists its source\n- [GitHub repository]({REPO})\n- [Video: What Is ARTEX? The FBI Warning Explained and What to Do Now]({VIDEO})\n")
+    + f"\n## Data and source\n\n- [Indicators (CSV)]({BLOB}02-detection/iocs.csv): each entry lists its source\n- [Break the Loop: one-page defense map (PDF)]({SITE}02-detection/break-the-loop-defense-map.pdf): each part of an autonomous offensive framework, with its weakness, a control, where to see it and a response to approve in advance\n- [GitHub repository]({REPO})\n- [Video: What Is ARTEX? The FBI Warning Explained and What to Do Now]({VIDEO})\n")
 print("built", len(PAGES), "pages")

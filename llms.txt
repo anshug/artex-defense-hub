@@ -16,5 +16,6 @@
 ## Data and source
 
 - [Indicators (CSV)](https://github.com/anshug/artex-defense-hub/blob/main/02-detection/iocs.csv): each entry lists its source
+- [Break the Loop: one-page defense map (PDF)](https://anshug.github.io/artex-defense-hub/02-detection/break-the-loop-defense-map.pdf): each part of an autonomous offensive framework, with its weakness, a control, where to see it and a response to approve in advance
 - [GitHub repository](https://github.com/anshug/artex-defense-hub)
 - [Video: What Is ARTEX? The FBI Warning Explained and What to Do Now](https://youtu.be/-pWjzODkgqA)

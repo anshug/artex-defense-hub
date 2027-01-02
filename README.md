@@ -13,7 +13,7 @@
 
 **Free ARTEX detection rules, indicators of compromise (IOCs), a hardening checklist, an incident response playbook and a board briefing.** For CISOs, SOC analysts, threat hunters, and cloud and identity teams who need to understand ARTEX, find out whether it has touched them, and make the next attempt fail.
 
-**Jump to:** [What is ARTEX](01-what-is-artex/README.md) | [Detection](02-detection/README.md) | [Rules](02-detection/rules/README.md) | [Checklist](03-hardening/README.md) | [Incident response](04-incident-response/README.md) | [Tabletop](04-incident-response/tabletop-exercise.md) | [Board briefing](05-executive-briefing/README.md) | [Advisories](06-references/README.md)
+**Jump to:** [What is ARTEX](01-what-is-artex/README.md) | [Detection](02-detection/README.md) | [One-page defense map (PDF)](02-detection/break-the-loop-defense-map.pdf) | [Rules](02-detection/rules/README.md) | [Checklist](03-hardening/README.md) | [Incident response](04-incident-response/README.md) | [Tabletop](04-incident-response/tabletop-exercise.md) | [Board briefing](05-executive-briefing/README.md) | [Advisories](06-references/README.md)
 
 Created by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/). Facts last checked: **25 December 2026**. Read it as a website: [anshug.github.io/artex-defense-hub](https://anshug.github.io/artex-defense-hub/)
 
@@ -32,7 +32,7 @@ Also available at [anshugupta.com](https://www.anshugupta.com/resources/artex-de
 | Section | Use it to |
 |---|---|
 | [1. What is ARTEX](01-what-is-artex/README.md) | Learn how it works, how it spread, and what happened in the reported incidents |
-| [2. Detection](02-detection/README.md) | Hunt by behavior, search the [indicators (CSV)](02-detection/iocs.csv), and start from [KQL, Sigma, Suricata and YARA rules](02-detection/rules/README.md) |
+| [2. Detection](02-detection/README.md) | Hunt by behavior, search the [indicators (CSV)](02-detection/iocs.csv), start from [KQL, Sigma, Suricata and YARA rules](02-detection/rules/README.md), and print the [Break the Loop defense map (PDF)](02-detection/break-the-loop-defense-map.pdf) |
 | [3. Hardening checklist](03-hardening/README.md) | Reduce exposure in priority order: first week, 30 days, 90 days |
 | [4. Incident response](04-incident-response/README.md) | Contain fast without losing evidence, report to the FBI, and rehearse with a [tabletop exercise](04-incident-response/tabletop-exercise.md) |
 | [5. Executive briefing](05-executive-briefing/README.md) | Brief a board or leadership team in five minutes |

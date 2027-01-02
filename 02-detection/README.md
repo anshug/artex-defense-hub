@@ -1,8 +1,12 @@
 # 2. Detection
 
-[Back to the hub](../README.md) | [Indicators (CSV)](iocs.csv) | [Starter rules](rules/README.md)
+[Back to the hub](../README.md) | [Indicators (CSV)](iocs.csv) | [Starter rules](rules/README.md) | [Defense map (PDF)](break-the-loop-defense-map.pdf)
 
 **Hunt for behavior first, indicators second.** Forks change names, icons and user agents. Timing, order and volume are harder to hide.
+
+## One-page defense map
+
+[**Break the Loop: a one-page defense map (PDF)**](break-the-loop-defense-map.pdf) covers ARTEX and similar tools such as Cairn, PentAGI, HexStrike and CyberStrikeAI. It takes each part of the attack loop (planner, workers, shared memory, model, credentials and outbound access) and gives its weakness, a control, where you would see it, and a response to approve in advance.
 
 ## Behavior to hunt for
 
